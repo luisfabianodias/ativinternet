@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATIV Internet</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+
+    /* ANIMAÇÃO */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+
+    .fade-up.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+
+  <link rel="icon" href="src/icon.png" type="image/png">
+  <link rel="shortcut icon" href="src/icon.png" type="image/png">
+</head>
+
+<body class="bg-[#060b0e] text-white">
+
+  <!-- HEADER -->
+  <header class="fixed top-0 left-0 w-full z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 md:px-6 py-4">
+
+      <img src="./src/logo.png" alt="ATIV" class="h-8 md:h-10 w-auto">
+
+      <nav class="hidden md:flex items-center gap-8 text-sm text-gray-300">
+        <a href="#inicio" class="hover:text-white transition">Início</a>
+        <a href="#servicos" class="hover:text-white transition">Serviços</a>
+        <a href="#sobre" class="hover:text-white transition">Sobre nós</a>
+        <a href="#planos" class="hover:text-white transition">Pacotes</a>
+      </nav>
+
+      <a href="https://wa.me/555430844546" target="_blank"
+        class="bg-[#8cfe33] text-black px-4 md:px-5 py-2 rounded-lg text-sm font-semibold hover:scale-105 transition">
+        Contrate
+      </a>
+
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio"
+    class="min-h-[calc(100vh-80px)] flex items-center px-4 md:px-6 pt-24 md:pt-0"
+    style="background: url('./src/fundo.png') center/cover no-repeat;">
+
+    <div class="max-w-7xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 items-center">
+
+      <div class="max-w-xl">
+        <p class="text-xs md:text-sm tracking-widest text-gray-400 uppercase">
+          Internet de verdade
+        </p>
+
+        <h1 class="text-2xl md:text-5xl font-extrabold leading-tight mt-4">
+          Internet <span class="text-[#8cfe33]">ultrarrápida</span><br>
+          para sua casa ou empresa
+        </h1>
+
+        <p class="text-gray-300 mt-4 md:mt-6 text-base md:text-lg">
+          Conexão estável, suporte humanizado e tecnologia de ponta.
+        </p>
+
+        <div class="flex items-center gap-4 mt-6">
+          <div class="flex -space-x-3">
+            <img src="src/pessoa1.png" class="w-8 h-8 md:w-10 md:h-10 rounded-full border-2 border-[#060b0e] object-cover">
+            <img src="src/pessoa2.png" class="w-8 h-8 md:w-10 md:h-10 rounded-full border-2 border-[#060b0e] object-cover">
+            <img src="src/pessoa3.png" class="w-8 h-8 md:w-10 md:h-10 rounded-full border-2 border-[#060b0e] object-cover">
+            <img src="src/pessoa4.png" class="w-8 h-8 md:w-10 md:h-10 rounded-full border-2 border-[#060b0e] object-cover">
+          </div>
+
+          <p class="text-gray-400 text-xs md:text-sm">
+            + de 1.000 clientes satisfeitos
+          </p>
+        </div>
+
+        <a href="https://wa.me/555430844546" target="_blank"
+          class="inline-block mt-6 md:mt-8 bg-[#8cfe33] text-black px-6 md:px-8 py-3 md:py-4 rounded-xl font-semibold hover:scale-105 transition">
+          Contratar agora
+        </a>
+      </div>
+
+      <div class="flex justify-center md:justify-end items-center">
+        <img src="./src/celulares.png" alt="App ATIV"
+          class="w-[280px] md:w-[520px]">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="py-16 md:py-24 px-4 md:px-6">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <div class="border border-gray-800 p-6 md:p-8 rounded-xl">
+        <h3 class="text-lg md:text-xl font-semibold">Velocidade real</h3>
+        <p class="text-gray-400 mt-3 text-sm md:text-base">Performance estável sem oscilações.</p>
+      </div>
+
+      <div class="bg-[#8cfe33] text-black p-6 md:p-8 rounded-xl">
+        <h3 class="text-lg md:text-xl font-semibold">Fibra óptica</h3>
+        <p class="mt-3 text-sm md:text-base">Tecnologia de última geração.</p>
+      </div>
+
+      <div class="border border-gray-800 p-6 md:p-8 rounded-xl">
+        <h3 class="text-lg md:text-xl font-semibold">Suporte ágil</h3>
+        <p class="text-gray-400 mt-3 text-sm md:text-base">Atendimento rápido e eficiente.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="py-16 md:py-24 px-4 md:px-6 text-center fade-up">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-2xl md:text-4xl font-bold">Quem somos</h2>
+      <p class="text-gray-400 mt-6 text-sm md:text-base">
+        Na <span class="text-[#8cfe33]">ATIV Internet</span>, acreditamos que estar conectado é, acima de tudo, estar próximo.
+
+Por trás de cada instalação, de cada atendimento e de cada mensagem respondida, existem pessoas que se importam de verdade. Nosso compromisso não é apenas entregar internet de qualidade, mas fazer parte do seu dia a dia, facilitando momentos, aproximando histórias e mantendo o que realmente importa sempre ao seu alcance.
+
+Valorizamos cada cliente como único, ouvindo, entendendo e oferecendo soluções feitas sob medida. Porque, para nós, tecnologia só faz sentido quando conecta pessoas com confiança, cuidado e respeito.
+      </p>
+    </div>
+  </section>
+
+  <!-- PLANOS -->
+  <section id="planos" class="py-16 md:py-24 px-4 md:px-6">
+    <div class="max-w-7xl mx-auto text-center">
+      <h2 class="text-2xl md:text-4xl font-bold">Escolha seu plano</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mt-10 md:mt-12">
+
+        <div class="border border-gray-800 p-6 md:p-8 rounded-xl">
+          <h3 class="text-lg md:text-xl">Start</h3>
+          <p class="text-3xl md:text-4xl font-bold mt-4">500MB</p>
+          <a href="https://wa.me/555430844546"
+            class="block mt-6 border border-[#8cfe33] py-3 rounded-lg hover:bg-[#8cfe33] hover:text-black transition">
+            Contratar
+          </a>
+        </div>
+
+        <div class="bg-[#8cfe33] text-black p-6 md:p-8 rounded-xl md:scale-105">
+          <h3 class="text-lg md:text-xl">Power</h3>
+          <p class="text-3xl md:text-4xl font-bold mt-4">800MB</p>
+          <a href="https://wa.me/555430844546"
+            class="block mt-6 bg-black text-white py-3 rounded-lg">
+            Contratar
+          </a>
+        </div>
+
+        <div class="border border-gray-800 p-6 md:p-8 rounded-xl">
+          <h3 class="text-lg md:text-xl">Premium</h3>
+          <p class="text-3xl md:text-4xl font-bold mt-4">1000MB</p>
+          <a href="https://wa.me/555430844546"
+            class="block mt-6 border border-[#8cfe33] py-3 rounded-lg hover:bg-[#8cfe33] hover:text-black transition">
+            Contratar
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="py-16 md:py-24 px-4 md:px-6 text-center fade-up">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-2xl md:text-4xl font-bold">Pronto para navegar em alta velocidade?</h2>
+      <p class="text-gray-400 mt-4 text-sm md:text-base">Fale com nossa equipe e contrate agora mesmo.</p>
+
+      <a href="https://wa.me/555430844546"
+        class="inline-block mt-6 md:mt-8 bg-[#8cfe33] text-black px-8 md:px-10 py-3 md:py-4 rounded-xl font-semibold hover:scale-105 transition">
+        Falar no WhatsApp
+      </a>
+    </div>
+  </section>
+
+<!-- SCRIPT ANIMAÇÃO -->
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, { threshold: 0.2 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+
+  <!-- FOOTER -->
+  <!-- FOOTER COMPLETO -->
+<footer class="border-t border-gray-800 mt-24">
+
+  <div class="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-16 grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12 items-start text-center md:text-left">
+
+    <!-- COLUNA 1 - LOGO -->
+    <div>
+      <img src="./src/logo.png" alt="ATIV" class="h-10 mb-4 mx-auto md:mx-0">
+      <p class="text-gray-500 text-sm max-w-xs mx-auto md:mx-0">
+        Conectando pessoas com qualidade, estabilidade e atendimento de verdade.
+      </p>
+    </div>
+
+    <!-- COLUNA 2 - CONTATO -->
+    <div>
+  <h3 class="text-lg font-semibold mb-4">Contato</h3>
+
+  <ul class="space-y-4 text-gray-400 text-sm">
+
+    <!-- EMAIL -->
+    <li class="flex items-center gap-3 justify-center md:justify-start">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-[#8cfe33]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+          d="M16 12H8m8 0l-8 6m8-6l-8-6m14 2v10a2 2 0 01-2 2H6a2 2 0 01-2-2V8a2 2 0 012-2h12a2 2 0 012 2z" />
+      </svg>
+
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contato@ativ.tec.br"   target="_blank" class="hover:text-white transition">
+        contato@ativ.tec.br
+      </a>
+    </li>
+
+    <!-- WHATSAPP -->
+    <li class="flex items-center gap-3 justify-center md:justify-start">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-[#8cfe33]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+          d="M3 5a2 2 0 012-2h2.28a2 2 0 011.94 1.515l.516 2.064a2 2 0 01-.45 1.948l-1.27 1.27a16.001 16.001 0 006.586 6.586l1.27-1.270a2 2 0 011.948-.45l2.064.516A2 2 0 0121 16.72V19a2 2 0 01-2 2h-1C10.163 21 3 13.837 3 5V5z" />
+      </svg>
+
+      <a href="https://wa.me/555430844546" target="_blank" class="hover:text-white transition">
+        WhatsApp
+      </a>
+    </li>
+
+    <!-- INSTAGRAM -->
+    <li class="flex items-center gap-3 justify-center md:justify-start">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-[#8cfe33]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <rect x="3" y="3" width="18" height="18" rx="4" ry="4" stroke-width="1.8"/>
+        <circle cx="12" cy="12" r="4" stroke-width="1.8"/>
+        <circle cx="17" cy="7" r="1.5" fill="currentColor"/>
+      </svg>
+
+      <a href="https://www.instagram.com/ativ.internet/" target="_blank" class="hover:text-white transition">
+        Instagram
+      </a>
+    </li>
+
+    <!-- TRABALHE CONOSCO -->
+    <li class="flex items-center gap-3 justify-center md:justify-start">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-[#8cfe33]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+          d="M16 7V5a4 4 0 00-8 0v2M4 7h16v11a2 2 0 01-2 2H6a2 2 0 01-2-2V7z" />
+      </svg>
+
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contato@ativ.tec.br&su=Trabalhe%20conosco%20-%20ATIV&body=Olá,%20gostaria%20de%20me%20candidatar%20a%20uma%20vaga%20na%20ATIV." target="_blank" class="hover:text-white transition">
+  Trabalhe conosco
+</a>
+    </li>
+
+  </ul>
+</div>
+
+    <!-- COLUNA 3 - MAPA -->
+    <div>
+      <h3 class="text-lg font-semibold mb-4 text-center md:text-left">Nossa localização</h3>
+
+      <div class="w-full h-[200px] md:h-[250px] rounded-xl overflow-hidden border border-gray-800">
+        <iframe 
+          src="https://www.google.com/maps?q=-28.5067941,-50.9371106&hl=pt-BR&z=16&output=embed"
+          width="100%" 
+          height="100%" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- LINHA FINAL -->
+  <div class="border-t border-gray-800 py-6 text-center text-gray-500 text-sm">
+    © 2026 ATIV Internet - Todos os direitos reservados
+  </div>
+
+</footer>
+
+</body>
+</html>
